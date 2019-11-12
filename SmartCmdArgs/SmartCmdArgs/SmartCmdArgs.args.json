@@ -1,0 +1,18 @@
+{
+  "FileVersion": 2,
+  "Id": "fc28d9be-7a55-4b5b-9b3d-c6e8a3517559",
+  "Items": [
+    {
+      "Id": "da57db24-d143-43b3-9b9b-5175b8620502",
+      "Command": "\"C:\\Users\\Felix\\Documents\\visual studio 2017\\Projects\\TestApps\\TestApps.sln\""
+    },
+    {
+      "Id": "ac3f6619-4027-4417-935c-824c3a45e604",
+      "Command": "/RootSuffix Exp"
+    },
+    {
+      "Id": "aeed5fa2-574f-49e2-92ea-771e3364d1e1",
+      "Command": "/Log"
+    }
+  ]
+}
