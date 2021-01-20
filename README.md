@@ -1,1 +1,1 @@
-Telecharger juste le SmartCmdArgs.vsix et installer le
+Telechargez juste le SmartCmdArgs.vsix et installez le
