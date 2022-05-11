@@ -1,0 +1,16 @@
+{
+  "FileVersion": 3,
+  "Id": "ac3337ce-05e2-4552-84a9-42f14a82faa4",
+  "PerConfigItems": [
+    {
+      "Config": "Any CPU|Debug",
+      "Id": "ffc12d37-8345-4bfc-a573-3774a76ddd0f",
+      "Items": []
+    },
+    {
+      "Config": "Any CPU|Release",
+      "Id": "cec4151d-669f-400f-bb34-d17cc28953f0",
+      "Items": []
+    }
+  ]
+}
