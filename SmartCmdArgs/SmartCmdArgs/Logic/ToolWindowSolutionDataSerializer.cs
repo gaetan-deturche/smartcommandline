@@ -40,11 +40,22 @@ namespace SmartCmdArgs.Logic
                 return new ToolWindowStateSolutionData();
             }
 
-            // At the moment there are two json formats.
-            // The 'old' format and the new one.
-            // The FileVersion property was introduced with the new format
-            // Hence, a missing FileVersion indicates the old format.
-            var obj = JObject.Parse(jsonStr);
+			// At the moment there are two json formats.
+			// The 'old' format and the new one.
+			// The FileVersion property was introduced with the new format
+			// Hence, a missing FileVersion indicates the old format.
+			JObject obj = null;
+            try
+			{
+
+				obj = JObject.Parse(jsonStr);
+            }
+            catch( Exception e)
+            {
+				Logger.Warn($"Failed to parse solution json with exception: '{e}'");
+				return new ToolWindowStateSolutionData();
+			}
+
             int fileVersion = ((int?)obj["FileVersion"]).GetValueOrDefault();
             Logger.Info($"Solution json file version is '{fileVersion}'");
 
